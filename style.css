@@ -1,0 +1,131 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5efe6; /* cream */
+  color: #3b2a1a; /* dark brown */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Main container */
+.container {
+  max-width: 700px;
+  width: 100%;
+  padding: 48px 20px;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  width: 130px;
+  margin-bottom: 20px;
+}
+
+/* Headings */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  letter-spacing: 1px; /* royal spacing */
+}
+
+h2 {
+  color: #c9a24d; /* gold */
+  margin: 12px 0 24px;
+  font-weight: 500;
+}
+
+/* Description */
+.description {
+  font-size: 0.95rem;
+  line-height: 1.8; /* elegant readability */
+  margin-bottom: 28px;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  background-color: #c9a24d; /* gold */
+  color: #ffffff;
+  padding: 6px 20px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 30px;
+}
+
+/* Email box */
+.email-box {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 34px;
+}
+
+.email-box input {
+  padding: 12px 14px;
+  width: 240px;
+  border: 1px solid #c9a24d;
+  border-radius: 4px;
+  outline: none;
+  background-color: #ffffff;
+}
+
+.email-box button {
+  background-color: #6b3e26; /* deep brown */
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.email-box button:hover {
+  background-color: #4e2b18;
+}
+
+/* Social icons */
+.socials a {
+  color: #6b3e26;
+  margin: 0 14px;
+  font-size: 1.25rem;
+  transition: color 0.3s ease;
+}
+
+.socials a:hover {
+  color: #c9a24d;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  padding: 20px;
+  font-size: 0.8rem;
+  color: #6b3e26;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  .logo {
+    width: 100px;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+}
